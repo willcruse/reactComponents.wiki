@@ -4,8 +4,8 @@ Displays a table
 Data is given to the table in the from:
 
 `
-headers: [Array of Column Headers],
-items: [Array of object each containing the same number of attributes]
+headers: [Array of Header Labels for Columns],
+items: [Array of objects]
 `
 
 ## Features
@@ -13,3 +13,6 @@ items: [Array of object each containing the same number of attributes]
 
 ## Dependencies
 None
+
+## Usage
+`<Table headers=[Header Array] items=[Object Array] />`
